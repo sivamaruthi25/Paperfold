@@ -1,0 +1,6 @@
+{
+  "name": "Paperfold — Free Private Browser PDF Tools",
+  "description": "Fast, mobile-friendly PDF tools with an AI PDF assistant. Extract pages, cut specific lines, convert to JPG/PNG/WebP/Text, compress, merge, split, rotate, and watermark PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

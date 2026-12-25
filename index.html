@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paperfold — Fast, Private Browser PDF Tools</title>
+    <meta
+      name="description"
+      content="Compress, convert, merge, split, rotate, delete, reorder, number, and watermark PDFs directly in your browser. Zero uploads, fast, and free."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Paperfold" />
+    <meta property="og:title" content="Paperfold — Fast, Private Browser PDF Tools" />
+    <meta
+      property="og:description"
+      content="Compress, convert, merge, split, rotate, delete, reorder, number, and watermark PDFs directly in your browser. Zero uploads, fast, and free."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Paperfold — Fast, Private Browser PDF Tools" />
+    <meta
+      name="twitter:description"
+      content="Compress, convert, merge, split, rotate, delete, reorder, number, and watermark PDFs directly in your browser. Zero uploads, fast, and free."
+    />
+    <meta name="theme-color" content="#0d5bd9" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('paperfold-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Paperfold",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "description": "Fast, private, browser-based PDF tools. Compress, convert, merge, split, rotate, delete, reorder, number, and watermark PDFs with zero server uploads.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
